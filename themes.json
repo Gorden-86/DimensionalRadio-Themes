@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "themes": [
+    {
+      "id": "teal",
+      "name": "暗夜深青",
+      "description": "深青色的暗色配色。",
+      "author": "Dimensional Radio",
+      "version": "1.0.0",
+      "isRichTheme": false,
+      "colors": {
+        "BgBrush": "#0D1313",
+        "PanelBrush": "#151D1C",
+        "AccentBrush": "#5FD3C8",
+        "TextBrush": "#EFF6F5"
+      },
+      "homepage": "https://github.com/Gorden-86/DimensionalRadio-Themes",
+      "downloadUrl": "https://raw.githubusercontent.com/Gorden-86/DimensionalRadio-Themes/main/packages/theme-teal.zip",
+      "md5": "16245f91dee1cb87e866e0415e9a963f",
+      "sha256": "d881ac3faea9732e2612fab981717c421b0f75b880f9ca3c458e70954535c0ec",
+      "size": 401
+    },
+    {
+      "id": "violet",
+      "name": "暗夜紫罗兰",
+      "description": "紫色的暗色配色。",
+      "author": "Dimensional Radio",
+      "version": "1.0.0",
+      "isRichTheme": false,
+      "colors": {
+        "BgBrush": "#110F17",
+        "PanelBrush": "#191721",
+        "AccentBrush": "#B08BFF",
+        "TextBrush": "#F2EFF9"
+      },
+      "homepage": "https://github.com/Gorden-86/DimensionalRadio-Themes",
+      "downloadUrl": "https://raw.githubusercontent.com/Gorden-86/DimensionalRadio-Themes/main/packages/theme-violet.zip",
+      "md5": "2a95c17cce8dfa731c9a5522e96db4fe",
+      "sha256": "152ce189ae9b1910f8d4e1e1c075418e6fca0cb7ee25316cc870f88024bcd662",
+      "size": 402
+    }
+  ]
+}
