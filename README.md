@@ -151,7 +151,7 @@ my-theme.zip
 
 或把打包好的 `.zip` 在「设置 → 外观 → 样式包」中点击「导入本地样式包」。
 
-### 提交到本仓库（`Gorden-86/DimensionalRadio-Themes`）
+### 提交到本仓库（`DimensionalRadio/DimensionalRadio-Themes`）
 1. 把上述文件打成 `.zip`（确保 `theme.json` 在 zip 根目录）。
 2. 计算 zip 的 SHA-256 与 MD5：
    ```powershell
@@ -173,9 +173,9 @@ my-theme.zip
        "AccentBrush": "#F48FB1",
        "TextBrush": "#F5EFF7"
      },
-     "previewUrl": "https://raw.githubusercontent.com/Gorden-86/DimensionalRadio-Themes/main/themes/my-theme/preview.jpg",
+     "previewUrl": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-Themes/main/themes/my-theme/preview.jpg",
      "homepage": "https://github.com/你的仓库",
-     "downloadUrl": "https://raw.githubusercontent.com/Gorden-86/DimensionalRadio-Themes/main/packages/theme-my-theme.zip",
+     "downloadUrl": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-Themes/main/packages/theme-my-theme.zip",
      "md5": "填32位小写MD5",
      "sha256": "填64位小写SHA-256",
      "size": 123456
